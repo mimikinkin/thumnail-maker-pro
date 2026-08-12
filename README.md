@@ -1,1 +1,0 @@
-# thumnail-maker-pro
